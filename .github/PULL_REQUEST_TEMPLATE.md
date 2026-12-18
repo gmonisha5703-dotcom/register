@@ -19,6 +19,7 @@ DO NOT MODIFY OR REMOVE THIS TEMPLATE (INCLUDING REMOVING COMMENTS) OR YOUR PR W
 
 # Website Preview
 <!-- Provide a LINK (not a screenshot) to your website below between the start/end markers. -->
+https://gmonisha5703-dotcom.github.io/monisha-portfolio/
 <!-- This should be a LINK to the existing domain your website is on, NOT the is-a.dev domain you're applying for. (e.g. https://abc.vercel.app, https://abc.github.io) -->
 
 <!-- WEBSITE_PREVIEW_START -->
@@ -26,6 +27,7 @@ DO NOT MODIFY OR REMOVE THIS TEMPLATE (INCLUDING REMOVING COMMENTS) OR YOUR PR W
 
 # Website Purpose
 <!-- Please tell us the purpose or motive behind your website in between the start/end markers. For example, it is a portfolio website, etc. -->
+This is my personal developer portfolio website. It showcases my technical skills in Python, Java, SQL, Web Development, and Data Analytics. It also includes my projects, education, internships, and certifications. The purpose of this website is to present my technical knowledge and development work.
 
 <!-- WEBSITE_PURPOSE_START -->
 <!-- WEBSITE_PURPOSE_END -->
